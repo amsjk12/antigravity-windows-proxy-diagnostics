@@ -1,0 +1,16 @@
+*.log
+*.local
+.env
+.env.*
+*.pcap
+*.pcapng
+*.har
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.yaml
+*.yml
+logs/
+private/
+raw/
